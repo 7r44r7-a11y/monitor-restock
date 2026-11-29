@@ -1,7 +1,7 @@
 {
   "_cache": {
     "note": {
-      "ultimaDescoberta": 1795944692031,
+      "ultimaDescoberta": 1795976069953,
       "handles": [
         "pokemon-30-anos-elite-trainer-box-9002146",
         "pokemon-30-anos-binder-collection-9002128",
@@ -33,7 +33,7 @@
         "https://www.centroxogo.pt/pokemon-tcg-30th-celebration-display-mini-tins-003pcdisplayt.html",
         "https://www.centroxogo.pt/pokemon-tcg-30th-pack-ultra-premium-29-saquetas-003pcpackultr.html"
       ],
-      "proximo": 13
+      "proximo": 1
     }
   },
   "continente:9002146": {
@@ -195,5 +195,10 @@
     "nome": "Pokémon TCG 30th Celebration Greninja Ex Box",
     "emStock": false,
     "url": "https://www.centroxogo.pt/pokemon-tcg-30th-celebration-greninja-ex-box-003pc10463102.html"
+  },
+  "centroxogo:pokemon-tcg-30th-celebration-elite-trainer-box-003pc10447101": {
+    "nome": "Pokémon TCG 30th Celebration Elite Trainer Box",
+    "emStock": false,
+    "url": "https://www.centroxogo.pt/pokemon-tcg-30th-celebration-elite-trainer-box-003pc10447101.html"
   }
 }

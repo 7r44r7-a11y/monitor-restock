@@ -1,7 +1,7 @@
 {
   "_cache": {
     "note": {
-      "ultimaDescoberta": 1796793617046,
+      "ultimaDescoberta": 1796843555026,
       "handles": [
         "pokemon-30-anos-elite-trainer-box-9002146",
         "pokemon-30-anos-binder-collection-9002128",
@@ -13,7 +13,7 @@
       ]
     },
     "centroxogo": {
-      "ultimaDescoberta": 1796719162995,
+      "ultimaDescoberta": 1796843557955,
       "urls": [
         "https://www.centroxogo.pt/pokemon-tcg-30th-celebration-tech-sticker-003pc10449101.html",
         "https://www.centroxogo.pt/pokemon-tcg-30th-celebration-binder-collection-003pc10450101.html",
@@ -23,7 +23,7 @@
         "https://www.centroxogo.pt/pokemon-tcg-30th-celebration-ditto-premium-003pc10469101.html",
         "https://www.centroxogo.pt/pokemon-tcg-30th-celebration-display-mini-tins-003pcdisplayt.html"
       ],
-      "proximo": 0
+      "proximo": 5
     }
   },
   "continente:9002146": {
@@ -33,7 +33,7 @@
   },
   "continente:9002128": {
     "nome": "Pokémon - Cartas TCG: Binder Collection 30 Anos",
-    "emStock": false,
+    "emStock": true,
     "url": "https://www.continente.pt/produto/pokemon---cartas-tcg-binder-collection-30-anos-9002128.html"
   },
   "continente:9002179": {
@@ -48,7 +48,7 @@
   },
   "continente:9002170": {
     "nome": "Pokémon - Cartas TCG: Poster Collection 30 Anos",
-    "emStock": false,
+    "emStock": true,
     "url": "https://www.continente.pt/produto/pokemon---cartas-tcg-poster-collection-30-anos-9002170.html"
   },
   "continente:9002162": {
@@ -88,7 +88,7 @@
   },
   "centroxogo:pokemon-tcg-30th-celebration-tech-sticker-003pc10449101": {
     "nome": "Pokémon TCG 30th Tech Sticker 3 Saquetas (EN)",
-    "emStock": false,
+    "emStock": true,
     "url": "https://www.centroxogo.pt/pokemon-tcg-30th-celebration-tech-sticker-003pc10449101.html"
   },
   "centroxogo:pokemon-tcg-30th-celebration-binder-collection-003pc10450101": {

@@ -1,7 +1,7 @@
 {
   "_cache": {
     "note": {
-      "ultimaDescoberta": 1796953599230,
+      "ultimaDescoberta": 1797009169604,
       "handles": [
         "pokemon-30-anos-elite-trainer-box-9002146",
         "pokemon-30-anos-binder-collection-9002128",
@@ -23,7 +23,7 @@
         "https://www.centroxogo.pt/pokemon-tcg-30th-celebration-ditto-premium-003pc10469101.html",
         "https://www.centroxogo.pt/pokemon-tcg-30th-celebration-display-mini-tins-003pcdisplayt.html"
       ],
-      "proximo": 1
+      "proximo": 6
     }
   },
   "continente:9002146": {
@@ -33,7 +33,7 @@
   },
   "continente:9002128": {
     "nome": "Pokémon - Cartas TCG: Binder Collection 30 Anos",
-    "emStock": true,
+    "emStock": false,
     "url": "https://www.continente.pt/produto/pokemon---cartas-tcg-binder-collection-30-anos-9002128.html"
   },
   "continente:9002179": {
@@ -93,7 +93,7 @@
   },
   "centroxogo:pokemon-tcg-30th-celebration-binder-collection-003pc10450101": {
     "nome": "Pokémon TCG 30th Celebration Binder Collection",
-    "emStock": false,
+    "emStock": true,
     "url": "https://www.centroxogo.pt/pokemon-tcg-30th-celebration-binder-collection-003pc10450101.html"
   },
   "centroxogo:pokemon-tcg-30th-celebration-booster-bundle-003pc10451101": {

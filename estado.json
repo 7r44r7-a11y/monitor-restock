@@ -1,7 +1,7 @@
 {
   "_cache": {
     "note": {
-      "ultimaDescoberta": 1797009169604,
+      "ultimaDescoberta": 1797065356140,
       "handles": [
         "pokemon-30-anos-elite-trainer-box-9002146",
         "pokemon-30-anos-binder-collection-9002128",
@@ -13,17 +13,18 @@
       ]
     },
     "centroxogo": {
-      "ultimaDescoberta": 1796953601215,
+      "ultimaDescoberta": 1797065358811,
       "urls": [
         "https://www.centroxogo.pt/pokemon-tcg-30th-celebration-tech-sticker-003pc10449101.html",
         "https://www.centroxogo.pt/pokemon-tcg-30th-celebration-binder-collection-003pc10450101.html",
+        "https://www.centroxogo.pt/pokemon-tcg-30th-celebration-booster-bundle-003pc10451101.html",
         "https://www.centroxogo.pt/pokemon-tcg-30th-celebration-figure-collection-003pc10452101.html",
         "https://www.centroxogo.pt/pokemon-tcg-30th-celebration-mini-tins-stdo-003pc10465101.html",
         "https://www.centroxogo.pt/pokemon-tcg-30th-celebration-battle-deck-stdo-003pc10468101.html",
         "https://www.centroxogo.pt/pokemon-tcg-30th-celebration-ditto-premium-003pc10469101.html",
         "https://www.centroxogo.pt/pokemon-tcg-30th-celebration-display-mini-tins-003pcdisplayt.html"
       ],
-      "proximo": 6
+      "proximo": 3
     }
   },
   "continente:9002146": {
@@ -33,7 +34,7 @@
   },
   "continente:9002128": {
     "nome": "Pokémon - Cartas TCG: Binder Collection 30 Anos",
-    "emStock": false,
+    "emStock": true,
     "url": "https://www.continente.pt/produto/pokemon---cartas-tcg-binder-collection-30-anos-9002128.html"
   },
   "continente:9002179": {
@@ -190,5 +191,15 @@
     "nome": "Pokémon TCG 30th Celebration Elite Trainer Box",
     "emStock": false,
     "url": "https://www.centroxogo.pt/pokemon-tcg-30th-celebration-elite-trainer-box-003pc10447101.html"
+  },
+  "continente:9002147": {
+    "nome": "Pokémon - Cartas TCG: Booster Bundle 30 Anos",
+    "emStock": false,
+    "url": "https://www.continente.pt/produto/pokemon---cartas-tcg-booster-bundle-30-anos-9002147.html"
+  },
+  "continente:9002159": {
+    "nome": "Pokémon - Cartas TCG: Mini Latas 30 Anos",
+    "emStock": true,
+    "url": "https://www.continente.pt/produto/pokemon---cartas-tcg-mini-latas-30-anos-9002159.html"
   }
 }

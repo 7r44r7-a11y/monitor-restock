@@ -1,7 +1,7 @@
 {
   "_cache": {
     "note": {
-      "ultimaDescoberta": 1797122579675,
+      "ultimaDescoberta": 1797170181026,
       "handles": [
         "pokemon-30-anos-elite-trainer-box-9002146",
         "pokemon-30-anos-binder-collection-9002128",
@@ -9,11 +9,13 @@
         "pokemon-30-anos-9002152",
         "pokemon-30-anos-poster-collection-9002170",
         "pokemon-30-anos-ultra-premium-collection-9002172",
-        "pokemon-30-anos-figure-collection-9002182"
+        "pokemon-30-anos-figure-collection-9002182",
+        "pokemon-30-anos-booster-bundle-9002147",
+        "pokemon-30-anos-mini-latas-9002159"
       ]
     },
     "centroxogo": {
-      "ultimaDescoberta": 1797065358811,
+      "ultimaDescoberta": 1797170185953,
       "urls": [
         "https://www.centroxogo.pt/pokemon-tcg-30th-celebration-tech-sticker-003pc10449101.html",
         "https://www.centroxogo.pt/pokemon-tcg-30th-celebration-binder-collection-003pc10450101.html",
@@ -24,7 +26,7 @@
         "https://www.centroxogo.pt/pokemon-tcg-30th-celebration-ditto-premium-003pc10469101.html",
         "https://www.centroxogo.pt/pokemon-tcg-30th-celebration-display-mini-tins-003pcdisplayt.html"
       ],
-      "proximo": 0
+      "proximo": 5
     }
   },
   "continente:9002146": {
@@ -201,5 +203,15 @@
     "nome": "Pokémon - Cartas TCG: Mini Latas 30 Anos",
     "emStock": true,
     "url": "https://www.continente.pt/produto/pokemon---cartas-tcg-mini-latas-30-anos-9002159.html"
+  },
+  "note:10772585021706": {
+    "nome": "Pokémon 30 Anos Booster Bundle",
+    "emStock": false,
+    "url": "https://noteonline.pt/products/pokemon-30-anos-booster-bundle-9002147"
+  },
+  "note:10772584857866": {
+    "nome": "Pokémon 30 Anos Mini Latas",
+    "emStock": false,
+    "url": "https://noteonline.pt/products/pokemon-30-anos-mini-latas-9002159"
   }
 }

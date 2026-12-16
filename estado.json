@@ -1,7 +1,7 @@
 {
   "_cache": {
     "note": {
-      "ultimaDescoberta": 1797406872044,
+      "ultimaDescoberta": 1797445561444,
       "handles": [
         "pokemon-30-anos-elite-trainer-box-9002146",
         "pokemon-30-anos-binder-collection-9002128",
@@ -26,7 +26,7 @@
         "https://www.centroxogo.pt/pokemon-tcg-30th-celebration-ditto-premium-003pc10469101.html",
         "https://www.centroxogo.pt/pokemon-tcg-30th-celebration-display-mini-tins-003pcdisplayt.html"
       ],
-      "proximo": 1
+      "proximo": 6
     }
   },
   "continente:9002146": {
@@ -201,7 +201,7 @@
   },
   "continente:9002159": {
     "nome": "Pokémon - Cartas TCG: Mini Latas 30 Anos",
-    "emStock": true,
+    "emStock": false,
     "url": "https://www.continente.pt/produto/pokemon---cartas-tcg-mini-latas-30-anos-9002159.html"
   },
   "note:10772585021706": {

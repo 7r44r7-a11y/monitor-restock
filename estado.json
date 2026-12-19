@@ -1,7 +1,7 @@
 {
   "_cache": {
     "note": {
-      "ultimaDescoberta": 1797685631447,
+      "ultimaDescoberta": 1797701829709,
       "handles": [
         "pokemon-30-anos-elite-trainer-box-9002146",
         "pokemon-30-anos-binder-collection-9002128",
@@ -15,8 +15,9 @@
       ]
     },
     "centroxogo": {
-      "ultimaDescoberta": 1797603017055,
+      "ultimaDescoberta": 1797701832916,
       "urls": [
+        "https://www.centroxogo.pt/pokemon-tcg-30th-celebration-ultra-premium-003pc10448101.html",
         "https://www.centroxogo.pt/pokemon-tcg-30th-celebration-tech-sticker-003pc10449101.html",
         "https://www.centroxogo.pt/pokemon-tcg-30th-celebration-binder-collection-003pc10450101.html",
         "https://www.centroxogo.pt/pokemon-tcg-30th-celebration-booster-bundle-003pc10451101.html",
@@ -26,7 +27,7 @@
         "https://www.centroxogo.pt/pokemon-tcg-30th-celebration-ditto-premium-003pc10469101.html",
         "https://www.centroxogo.pt/pokemon-tcg-30th-celebration-display-mini-tins-003pcdisplayt.html"
       ],
-      "proximo": 7
+      "proximo": 3
     }
   },
   "continente:9002146": {
